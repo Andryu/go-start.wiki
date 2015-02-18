@@ -8,3 +8,6 @@ http://methane.hatenablog.jp/entry/2013/11/11/Go_%E3%81%A7%E6%9B%B8%E3%81%84%E3%
 - graceful restart
 
 http://astaxie.gitbooks.io/build-web-application-with-golang/content/ja/12.3.html
+
+- circusの実装例
+http://d.hatena.ne.jp/nullpobug/20120719/1342704741
